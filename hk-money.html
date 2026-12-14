@@ -15,6 +15,15 @@
     html,body{margin:0;background:#dfe9f2}
     .pg{width:100%;max-width:430px;margin:0 auto;min-height:100vh}
   </style>
+  <!-- Google Analytics, כמו בדף הבית. קישור אישי ?l=<מספר ליד> נרשם כאירוע lead_visit, בלי פרטים מזהים. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8E93M3P2YN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8E93M3P2YN');
+    (function(){var m=/[?&]l=(\d{1,6})\b/.exec(location.search); if(m) gtag('event','lead_visit',{lead_ref:m[1]});})();
+  </script>
 </head>
 <body>
 <div dir="rtl" class="pg" style="box-sizing: border-box; background: #eef4f9; color: #0c4068; font-family: Heebo, sans-serif; padding: 22px 22px 28px; display: flex; flex-direction: column; gap: 20px">
