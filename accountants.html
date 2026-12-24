@@ -52,6 +52,14 @@ a{color:inherit}
 .film__wait strong{font:800 clamp(26px,3.4vw,44px)/1.15 'Heebo'}
 .film__wait span{color:#a9d6f1;margin-top:10px;font-size:17px}
 .film__box.nofilm video{display:none}.film__box.nofilm .film__wait{display:flex}
+.film__cover{position:absolute;inset:0;width:100%;border:0;cursor:pointer;background:var(--navy-d);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:inherit;padding:0}
+.film__play{width:128px;height:128px;border-radius:50%;background:var(--salmon);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.35);transition:transform .2s}
+.film__play svg{width:56px;height:56px;margin-inline-start:-6px}
+.film__cover:hover .film__play{transform:scale(1.06)}
+.film__go{font-size:34px;font-weight:800;letter-spacing:-.01em;margin-top:10px}
+.film__len{font-size:16px;opacity:.7}
+.film__box.playing .film__cover{display:none}
+@media(max-width:700px){.film__play{width:84px;height:84px}.film__play svg{width:38px;height:38px}.film__go{font-size:22px;margin-top:4px}.film__len{font-size:14px}}
 .film__cap{text-align:center;color:var(--muted);font-size:15px;padding:16px 0 0}
 
 /* ── רגעים ── */
@@ -246,9 +254,14 @@ html{scroll-padding-top:70px}
   <div class="film-wrap">
     <div class="film">
       <div class="film__box" id="film">
-        <video controls preload="metadata" playsinline poster="assets/explainer-poster.jpg" src="assets/explainer.mp4"></video>
+        <video preload="metadata" playsinline src="assets/explainer.mp4"></video>
+        <button type="button" class="film__cover" id="film-cover" aria-label="צפו בסרטון">
+          <span class="film__play"><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z" fill="currentColor"/></svg></span>
+          <span class="film__go">צפו בסרטון</span>
+          <span class="film__len">דקה אחת</span>
+        </button>
       </div>
-      <p class="film__cap">דקה אחת · נתוני ההדגמה בדויים</p>
+      <p class="film__cap">נתוני ההדגמה בדויים</p>
     </div>
   </div>
 </section>
@@ -450,5 +463,6 @@ html{scroll-padding-top:70px}
   });
 })();
 </script>
+<script>(function(){var b=document.getElementById('film'),c=document.getElementById('film-cover');if(!b||!c)return;var v=b.querySelector('video');c.addEventListener('click',function(){b.classList.add('playing');v.controls=true;var p=v.play();if(p&&p.catch)p.catch(function(){});});})();</script>
 </body>
 </html>
