@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HK Studio לרואי חשבון · הזיכרון של המשרד</title>
-<meta name="description" content="כל מה שלקוח אמר למשרד, בטלפון, בפגישה ובוואטסאפ, נשמר לבד ומחכה לך בבוקר. HK Studio לרואי חשבון, בלי תשלום.">
+<meta name="description" content="כל מה שלקוח אמר למשרד, בטלפון, בפגישה ובוואטסאפ, נשמר לבד ומחכה לך בבוקר במייל. HK Studio לרואי חשבון, בלי הטמעה.">
 <meta property="og:title" content="HK Studio לרואי חשבון · הזיכרון של המשרד">
 <meta property="og:description" content="כל מה שלקוח אמר למשרד, בטלפון, בפגישה ובוואטסאפ, נשמר לבד ומחכה לך בבוקר.">
 <meta property="og:image" content="https://hak.co.il/assets/explainer-poster.jpg">
@@ -116,13 +116,45 @@ a{color:inherit}
 .mail li span{display:block;font-size:13.5px;color:var(--p-mut);margin-top:3px}
 .mail__f{font-size:14px;color:var(--p-mut);padding-top:16px}
 
+/* ── בלי הטמעה ── */
+.open .lead--b{font-weight:800;color:#fff;margin-top:14px}
+.noimp{background:var(--off);padding:110px 0 120px}
+.noimp h2{font:900 clamp(64px,10vw,150px)/.95 'Heebo';letter-spacing:-.03em;color:var(--navy)}
+.noimp__sub{font-size:clamp(20px,1.9vw,26px);color:#4a5a6a;margin-top:22px;max-width:720px}
+.noimp ol{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;border-top:2px solid var(--navy)}
+.noimp li{padding-top:24px}
+.noimp li b{display:block;font:900 clamp(22px,2.2vw,30px)/1.15 'Heebo';color:var(--navy);letter-spacing:-.01em}
+.noimp li span{display:block;margin-top:10px;font-size:19px;color:#4a5a6a}
+.mo--white{background:#fff}
+
 /* ── העסקה ── */
-.deal{background:var(--salmon);color:var(--navy-d);padding:128px 0}
-.deal__k{font:800 18px 'Heebo';letter-spacing:.04em;margin-bottom:22px}
-.deal h2{font:900 clamp(34px,4.5vw,66px)/1.08 'Heebo';letter-spacing:-.02em;max-width:1040px;text-wrap:balance}
-.deal ul{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 56px;border-top:2px solid var(--navy-d);padding-top:26px}
-.deal li{font:900 clamp(24px,2.6vw,36px)/1.1 'Heebo'}
-.deal__n{margin-top:30px;font-size:15.5px;max-width:640px;opacity:.85}
+.deal{background:var(--navy);color:#fff;padding:128px 0}
+.deal__k{font:800 18px 'Heebo';letter-spacing:.04em;margin-bottom:22px;color:var(--salmon)}
+.deal h2{font:900 clamp(40px,5.6vw,84px)/1.04 'Heebo';letter-spacing:-.02em;max-width:1040px;text-wrap:balance}
+.deal h2 span{color:var(--salmon);display:block}
+.deal__p{font-size:clamp(20px,1.9vw,25px);line-height:1.5;color:#dbeaf5;margin-top:30px;max-width:760px}
+.deal__n{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.22);font-size:15.5px;max-width:760px;color:#a9d6f1}
+
+/* ── HK Money ── */
+.hkm{background:#fff;padding:120px 0}
+.hkm__k{font:800 18px 'Heebo';letter-spacing:.04em;margin-bottom:18px;color:var(--salmon-h)}
+.hkm h2{font:900 clamp(32px,4vw,56px)/1.06 'Heebo';letter-spacing:-.02em;color:var(--navy);max-width:900px;text-wrap:balance}
+.hkm__g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:72px;margin-top:56px;align-items:start}
+.hkm__l{list-style:none;margin:0;padding:0;border-top:2px solid var(--navy)}
+.hkm__l li{padding:20px 0;border-bottom:1px solid var(--border)}
+.hkm__l b{display:block;font:800 22px/1.25 'Heebo';color:var(--navy)}
+.hkm__l span{display:block;font-size:18px;color:#4a5a6a;margin-top:4px}
+.hkm__p{background:var(--off);border-radius:22px;padding:34px 32px}
+.hkm__p strong{display:block;font:900 clamp(56px,6vw,84px)/1 'Heebo';letter-spacing:-.03em;color:var(--navy)}
+.hkm__p em{display:block;font-style:normal;font:500 18px 'Heebo';color:var(--muted);margin-top:6px}
+.hkm__p p{font:800 20px/1.3 'Heebo';color:var(--navy);margin-top:22px}
+.hkm__p small{display:block;font-size:15px;color:var(--muted);margin-top:8px}
+.hkm__p .btn{margin-top:24px;width:100%;text-align:center}
+.hkm__y{margin-top:56px;font-size:clamp(20px,1.9vw,25px);line-height:1.45;color:#22364a;max-width:900px}
+.hkm__y b{color:var(--navy);font-weight:800}
+.reply__k{font:600 12.5px 'Rubik';color:var(--p-mut);margin-bottom:6px}
+.reply p{margin:0 !important}
+.lnk{font:500 14px 'Rubik';color:var(--p-navy);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 
 /* ── מה עובד ── */
 .st{padding:120px 0}
@@ -174,7 +206,9 @@ a{color:inherit}
   .mo--flip .mo__t{order:-1}
   .film-wrap{margin-top:52px}
   .mo,.st,.roll,.dec{padding:72px 0}.deal{padding:80px 0}.go{padding:64px 0 80px}
-  .deal ul{grid-template-columns:1fr;gap:10px}
+  .noimp{padding:64px 0 72px}.noimp ol{grid-template-columns:1fr;margin-top:36px;border-top:0}.noimp li{border-top:2px solid var(--navy);padding:18px 0 22px}
+  .hkm{padding:72px 0}.hkm__g{grid-template-columns:minmax(0,1fr);gap:36px;margin-top:36px}.hkm__y{margin-top:36px}
+  .ln .lnk{grid-column:2;justify-self:start}
   .st__g{grid-template-columns:1fr;gap:40px}
   .roll ol{grid-template-columns:1fr 1fr;row-gap:36px}
   .ln{grid-template-columns:64px 1fr}.ln .src,.ln .dot{grid-column:2;justify-self:start}
@@ -248,7 +282,8 @@ html{scroll-padding-top:70px}
     </div>
     <div>
       <h1>HK Studio.<span>הזיכרון של המשרד.</span></h1>
-      <p class="lead">כל מה שלקוח אמר למשרד, בטלפון, בפגישה ובוואטסאפ, נשמר לבד ומחכה לך בבוקר.</p>
+      <p class="lead">כל מה שלקוח אמר למשרד, בטלפון, בפגישה ובוואטסאפ, נשמר לבד ומחכה לך בבוקר במייל.</p>
+      <p class="lead lead--b">בלי הטמעה. אנחנו מחברים הכול.</p>
     </div>
   </div>
   <div class="film-wrap">
@@ -266,14 +301,26 @@ html{scroll-padding-top:70px}
   </div>
 </section>
 
+<!-- בלי הטמעה -->
+<section class="noimp" id="noimp">
+  <div class="in">
+    <h2>בלי הטמעה.</h2>
+    <p class="noimp__sub">המשרד ממשיך לעבוד בדיוק כמו היום. אנחנו עושים את כל השאר.</p>
+    <ol>
+      <li><b>אנחנו מחברים הכול.</b><span>את הטלפונים, את הפגישות ואת קבוצות הוואטסאפ.</span></li>
+      <li><b>כל בוקר מגיע מייל.</b><span>מה קרה אתמול, ומה דורש טיפול היום.</span></li>
+      <li><b>רוצה לראות יותר? נכנסים.</b><span>המערכת פתוחה למי שרוצה. מי שלא, נשאר עם המייל.</span></li>
+    </ol>
+  </div>
+</section>
+
 <!-- 2א · הלקוח אומר ששלח -->
-<section class="mo mo--off" id="m1">
+<section class="mo" id="m1">
   <div class="in">
     <div class="mo__t">
       <div class="mo__n">01</div>
       <h2>הוא אומר ששלח. המשרד יודע מה הגיע.</h2>
-      <p>לחיצה אחת על ההודעה של אלון, ומיכל רואה מה נשלח, מתי, ומי קיבלה. עם תשובה מוכנה.</p>
-      <span class="mo__st">הכרטיס בדרך · הזיכרון שמאחוריו עובד היום</span>
+      <p>לחיצה אחת על ההודעה של אלון, ומיכל רואה מה נשלח, מתי, ומי קיבלה. עם תשובה מוצעת.</p>
     </div>
     <div class="scr">
       <div class="scr__band"><h4>מה נשלח ומתי</h4><small>נגריית אלון בע״מ · דפי בנק</small><span class="scr__demo" style="color:#bcd6ea;border-color:#6f93b3">להמחשה</span></div>
@@ -283,8 +330,8 @@ html{scroll-padding-top:70px}
         <div class="ln"><time>02.12<small>10:14</small></time><p><b>יעל מזרחי שלחה דפי בנק של אוקטובר.</b><br>דנה אישרה קבלה.</p><span class="dot o">התקבל</span></div>
         <div class="ln"><time>נובמבר</time><p><b>דפי בנק של נובמבר לא הגיעו.</b><br>המועד הקרוב: 15.12, מע״מ ומקדמות.</p><span class="dot w">חסר · 5 ימים למועד</span></div>
         <div class="reply">
+          <div class="reply__k">תשובה מוצעת</div>
           <p>«אלון, ב-02.12 קיבלנו מיעל את דפי הבנק של אוקטובר. של נובמבר עוד לא הגיעו אלינו. אפשר לשלוח אותם עד יום ראשון?»</p>
-          <span class="pbtn main">לשלוח בקבוצה</span><span class="pbtn">לערוך</span>
         </div>
       </div>
     </div>
@@ -292,7 +339,7 @@ html{scroll-padding-top:70px}
 </section>
 
 <!-- 2ב · המייל של הבוקר -->
-<section class="mo mo--flip" id="m2">
+<section class="mo mo--off mo--flip" id="m2">
   <div class="in">
     <div class="mail">
       <div class="mail__meta"><span>אל: מיכל אהרון · לביא ושות׳, רואי חשבון</span><span>יום חמישי 10.12 · 07:30</span></div>
@@ -309,7 +356,6 @@ html{scroll-padding-top:70px}
       <div class="mo__n">02</div>
       <h2>היום שלה מתחיל במייל אחד.</h2>
       <p>כל עובדת מקבלת בבוקר את מה שדורש אותה, עם המקור לכל שורה. אין צורך לפתוח מערכת כדי לדעת מה בוער.</p>
-      <span class="mo__st">בדרך</span>
     </div>
   </div>
 </section>
@@ -321,7 +367,6 @@ html{scroll-padding-top:70px}
       <div class="mo__n">03</div>
       <h2>דנה עזבה. התיק נשאר במשרד.</h2>
       <p>מיכל נכנסה ב-01.12 וקיבלה עמוד אחד לכל לקוח: מה פתוח, מה הובטח, ומה חשוב לדעת עליו.</p>
-      <span class="mo__st">הדף בדרך · הזיכרון שהוא נשען עליו עובד היום</span>
     </div>
     <div class="scr">
       <div class="scr__band"><h4>העברת מקל · נגריית אלון בע״מ</h4><small>מדנה למיכל אהרון · חפיפה 01.12 עד 04.12</small></div>
@@ -332,14 +377,14 @@ html{scroll-padding-top:70px}
         <div class="ln"><time>נובמבר</time><p><b>דפי בנק של נובמבר.</b> של אוקטובר התקבלו ב-02.12.</p><span class="dot w">חסר</span></div>
         <div class="scr__h">מה חשוב לדעת על אלון</div>
         <div class="ln"><time>הלקוח</time><p>עונה מהר בוואטסאפ; בטלפון רק אחרי 12:00.<br>לא אוהב הפתעות בתשלומי מס.</p><span class="src">זיכרון לקוח</span></div>
-        <div class="ln"><time>03.12<small>11 דק׳</small></time><p>השיחה המלאה של אלון ודנה, עם תמלול וסיכום.</p><span class="pbtn">להאזין</span></div>
+        <div class="ln"><time>03.12<small>11 דק׳</small></time><p>השיחה המלאה של אלון ודנה, עם תמלול וסיכום.</p><span class="lnk">להאזין</span></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- 2ד · אירוע לקוח -->
-<section class="mo mo--off mo--flip" id="m4">
+<section class="mo mo--flip" id="m4">
   <div class="in">
     <div class="scr">
       <div class="scr__band"><h4>אירועי לקוח</h4><small>מה נשמע בשיחות, ומה כדאי לעשות עם זה</small><span class="scr__demo" style="color:#bcd6ea;border-color:#6f93b3">להמחשה</span></div>
@@ -347,16 +392,14 @@ html{scroll-padding-top:70px}
         <div class="scr__h">א.ב. הובלות · הלוואה, קושי בהחזרים</div>
         <div class="quote">«אני בודק הלוואה למשאית חדשה, לא בטוח שאעמוד בהחזרים» <span class="src">שיחת טלפון עם מיכל · 07.12</span></div>
         <div class="ln"><time>מומלץ</time><p><b>לשבת עם אבי על ההחזרים לפני שהוא חותם.</b><br>להעביר ליואב לביא.</p><span></span></div>
-        <div style="padding:14px 0 6px"><span class="pbtn main">לייעץ בעצמי</span><span class="pbtn">להציע ליווי תזרימי</span></div>
         <div class="scr__h">מאפיית השדרה · עובד חדש ב-01.01</div>
-        <div class="ln"><time>09.12<small>14:10</small></time><p>רונית סיפרה שעובד חדש מתחיל אצלה בראשון לינואר.</p><span class="pbtn">להעביר לשירן</span></div>
+        <div class="ln"><time>09.12<small>14:10</small></time><p>רונית סיפרה שעובד חדש מתחיל אצלה בראשון לינואר.</p><span class="src">הועבר לשירן כהן</span></div>
       </div>
     </div>
     <div class="mo__t">
       <div class="mo__n">04</div>
       <h2>לקוח סיפר על הלוואה. ידעת בזמן.</h2>
-      <p>הלוואה, עובד חדש, ירידה במחזור: מה שלקוח אומר בדרך אגב מגיע לרואה החשבון כשעוד אפשר לעזור. ומכאן מגיעים הלקוחות ל-HK.</p>
-      <span class="mo__st">בדרך</span>
+      <p>הלוואה, עובד חדש, ירידה במחזור: מה שלקוח אומר בדרך אגב מגיע לרואה החשבון כשעוד אפשר לעזור.</p>
     </div>
   </div>
 </section>
@@ -364,42 +407,34 @@ html{scroll-padding-top:70px}
 <!-- 3 · העסקה -->
 <section class="deal" id="deal">
   <div class="in">
-    <div class="deal__k">העסקה</div>
-    <h2>המשרד מקבל את HK Studio בלי תשלום. כשלקוח שלך צריך סדר בתזרים, אתה יכול להציע לו ליווי של HK.</h2>
-    <ul><li>אין מכסה.</li><li>אין עמלה.</li><li>לא פונים ללקוחות שלך.</li></ul>
-    <p class="deal__n">אנשי HK לא ניגשים לשיחות, לתמלולים או לתיקי הלקוחות של המשרד; פרטי לקוח עוברים ל-HK רק אחרי שרואה החשבון הציע לו ליווי והוא הסכים.</p>
+    <div class="deal__k">מה אנחנו מבקשים בתמורה</div>
+    <h2><span>15 לקוחות שלך</span> בליווי של HK Money.</h2>
+    <p class="deal__p">המשרד לא משלם על HK Studio. מה שאנחנו מבקשים הוא הפניה שלך: 15 לקוחות שצריכים סדר בתזרים, עם המלצה שלך על הליווי.</p>
+    <p class="deal__n">אנשי HK לא ניגשים לשיחות, לתמלולים או לתיקי הלקוחות של המשרד; פרטי לקוח עוברים ל-HK רק אחרי שהפנית אותו והוא הסכים.</p>
   </div>
 </section>
 
-<!-- 4 · מה עובד ומה נבנה -->
-<section class="st" id="status">
+<!-- 4 · מה הלקוח מקבל ב-HK Money -->
+<section class="hkm" id="hkmoney">
   <div class="in">
-    <h2>מה עובד היום, ומה בדרך.</h2>
-    <p class="st__sub">המנוע כבר רץ אצל היועצים של HK. מה שחסר הוא ההתאמה למשרד רואי חשבון.</p>
-    <div class="st__g">
-      <div class="st__c">
-        <h3><i></i>עובד היום</h3>
-        <ul>
-          <li>הקלטת שיחות טלפון ופגישות<small>מהנייד של העובדת, מפגישת וידאו ומהאפליקציה</small></li>
-          <li>תמלול וסיכום בעברית</li>
-          <li>זיכרון לקוח<small>כל שורה עם תאריך ומקור</small></li>
-          <li>חיפוש «מתי דיברנו על…»</li>
-          <li>קבוצות וואטסאפ נשמרות ומסוכמות כל לילה</li>
-          <li>סיכום פגישה ללקוח, אחרי אישור העובדת</li>
-        </ul>
-      </div>
-      <div class="st__c st__c--b">
-        <h3><i></i>בדרך</h3>
-        <ul>
-          <li>המייל היומי</li>
-          <li>דף העברת מקל</li>
-          <li>תפקיד «רואה חשבון» והסרגל שלו</li>
-          <li>הפרדה בין משרדים, נבדקת</li>
-          <li>הודעת הקלטה, הסכמות ומחיקה</li>
-          <li>«לא להקליט» ואישור הבטחה בידי העובדת</li>
-        </ul>
+    <div class="hkm__k">ומה הלקוח שלך מקבל</div>
+    <h2>אנחנו מנהלים לו את התזרים. הוא מנהל את העסק.</h2>
+    <div class="hkm__g">
+      <ul class="hkm__l">
+        <li><b>מנהל תזרים אישי, כלכלן שמכיר את העסק</b><span>מעדכן את התזרים כל יום, בודק תשלומים, וזמין לו ישירות.</span></li>
+        <li><b>יועץ פיננסי בכיר בחודש הראשון</b><span>שלוש פגישות: תמונת מצב, תחזית תזרים, תקציב ויעדים.</span></li>
+        <li><b>מערכת פיננסית שתמיד מעודכנת</b><span>תמונת מצב, תחזית קדימה, תקציב, יעדים ודוחות, במקום אחד.</span></li>
+        <li><b>KAI, עוזר פיננסי בוואטסאפ</b><span>שואלים בשפה פשוטה, ומקבלים תשובה לפני כל החלטה על כסף.</span></li>
+      </ul>
+      <div class="hkm__p">
+        <strong>950 ₪</strong>
+        <em>לחודש + מע״מ</em>
+        <p>בלי התחייבות. עוצרים מתי שרוצים.</p>
+        <small>הקמה חד-פעמית: 1,500 ₪. את כל ההקמה אנחנו עושים.</small>
+        <a class="btn btn--line" href="/hk-money">לראות מה הלקוח מקבל</a>
       </div>
     </div>
+    <p class="hkm__y"><b>ומה יוצא מזה למשרד שלך:</b> לקוח עם תזרים מסודר משלם בזמן, מביא חומר בזמן, ולא מופתע מתשלום מס.</p>
   </div>
 </section>
 
@@ -408,7 +443,7 @@ html{scroll-padding-top:70px}
   <div class="in">
     <div>
       <h2>רוצה את זה במשרד שלך?</h2>
-      <p class="cta__sub">שיחת פתיחה של חצי שעה. נראה לך את המוצר על משרד כמו שלך, ותחליט.</p>
+      <p class="cta__sub">בלי הטמעה. משאירים פרטים, אנחנו מחברים הכול, והמשרד מתחיל לקבל מייל כל בוקר.</p>
     </div>
     <form class="cta__form" id="mn-form" novalidate>
       <input type="text" id="mn-name" name="name" placeholder="שם מלא" autocomplete="name" aria-label="שם מלא" required>
@@ -424,8 +459,8 @@ html{scroll-padding-top:70px}
       <p class="acc-form__err" id="mn-err" role="alert">חסר שם, שם משרד או טלפון. מלאו את שלושתם ונחזור אליכם.</p>
       <p class="acc-form__err" id="mn-fail" role="alert">השליחה לא הצליחה, והפרטים נשארו כאן. אפשר לנסות שוב, או לכתוב ל-HK בוואטסאפ: <a href="https://wa.me/972559647897">055-964-7897</a></p>
       <button type="submit" class="btn btn--salmon">אני רוצה את זה במשרד שלי</button>
-      <p class="cta__fine">הפרטים משמשים רק לתיאום השיחה.</p>
-      <div class="acc-form__ok" aria-live="polite"><b>קיבלנו.</b><p>נחזור אליכם לתיאום שיחת הפתיחה.</p></div>
+      <p class="cta__fine">הפרטים משמשים רק ליצירת קשר.</p>
+      <div class="acc-form__ok" aria-live="polite"><b>קיבלנו.</b><p>נחזור אליכם ונחבר את המשרד.</p></div>
     </form>
   </div>
 </section>
